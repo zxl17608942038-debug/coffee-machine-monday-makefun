@@ -3,6 +3,7 @@
 
 Coffee machine: steeping patience, Monday one cup at a time.
 Final revision: re-read the brief; verified twice under the limit.
+Parent test 2026-12-28: ran twice, entry.txt 97 chars, deterministic.
 """
 import os
 from pathlib import Path
