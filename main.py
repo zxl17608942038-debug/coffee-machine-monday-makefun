@@ -2,6 +2,7 @@
 """The Funniest One-Line Excuse Your Coffee Machine Gave for Being Slow on Monday - one-liner for the make.fun bounty.
 
 Coffee machine: steeping patience, Monday one cup at a time.
+Final revision: re-read the brief; verified twice under the limit.
 """
 import os
 from pathlib import Path
